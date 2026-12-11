@@ -1,0 +1,251 @@
+mention_id,comment_id,surface,which,player,my_form,my_nickname_kind,my_sentiment
+692,ekmc3s4,Wade,,Dwyane Wade,last,,pos
+693,ekmc3s4,Dirk,sampled row 1 of 2,Dirk Nowitzki,first,,pos
+694,ekmc3s4,Dirk,sampled row 2 of 2,Dirk Nowitzki,first,,pos
+695,ekmc3s4,Carter,,Vince Carter,last,,pos
+965,el1t3hp,Cousins,,DeMarcus Cousins,last,,neu
+758,ekq2uga,LeBron James,,LeBron James,full,,neu
+342,ek818vt,Giannis,,Giannis Antetokounmpo,first,,neg
+168,ejzycac,PG,,Paul George,nick,n,neu
+1111,el8n1cq,curry,,Stephen Curry,last,,neg
+138,ejxhysp,Steph,,Stephen Curry,first,,pos
+139,ejxhysp,Wade,,Dwyane Wade,last,,neu
+208,ek2gysh,Kurucs,,Rodions Kurucs,last,,neg
+507,ekfvar7,Bron,,LeBron James,nick,n,pos
+388,ekcb0oj,LeBron,,LeBron James,first,,neg
+803,ektl1fa,ben simmons,,Ben Simmons,full,,neg
+1063,el7gfc0,Silver,,Adam Silver,x,,
+532,ekg40ud,Draymond,,Draymond Green,first,,neg
+535,ekg40ud,demarcus,,DeMarcus Cousins,first,,neg
+536,ekg40ud,Quinn cook,,Quinn Cook,full,,neu
+445,ekezuca,Siakam,,Pascal Siakam,last,,neg
+542,ekholg7,Harden,,James Harden,last,,neg
+884,ekxi9ew,Steph,,Stephen Curry,nick,n,pos
+44,ejwolpr,shaq,,Shaquille O'Neal,nick,n,neu
+351,ek9mfg0,Gordon,,Eric Gordon,last,,neg
+352,ek9mfg0,Tucker,,P.J. Tucker,last,,neg
+354,ek9jmlc,Dwade,,Dwyane Wade,nick,n,pos
+319,ek7yfxs,Harden,,James Harden,last,,pos
+793,ekrwraw,Montrezl,,Montrezl Harrell,first,,pos
+668,eklyege,Paul George,,Paul George,full,,pos
+336,ek9ujsa,KD,,Kevin Durant,nick,n,pos
+1007,el2v30p,Felton,,Raymond Felton,last,,neg
+874,ekz1qq0,KD,,Kevin Durant,nick,n,pos
+404,ekchahp,Tatum,,Jayson Tatum,last,,pos
+273,ek6s0ni,Porter,,Otto Porter Jr.,last,,neu
+275,ek6s0ni,Dunn,,Kris Dunn,last,,neu
+49,ejy98w5,Booker,,Devin Booker,last,,pos
+51,ejy98w5,Ayton,,Deandre Ayton,last,,pos
+1101,ela6f4l,LeVert,,Caris LeVert,last,,pos
+650,ekm2zyq,Kobe,,Kobe Bryant,first,,pos
+876,ekz0n0h,Harden,,James Harden,last,,pos
+636,ekimt85,wade,,Dwyane Wade,last,,neu
+100,ejy3omk,Kawhi,,Kawhi Leonard,first,,neu
+101,ejy3omk,JJ Redick,,JJ Redick,full,,neu
+362,ek997bi,Lonzo Ball,,Lonzo Ball,full,,neu
+985,el2fkri,Norm,,Norman Powell,nick,n,neg
+494,ekf8x71,Durant,,Kevin Durant,last,,pos
+575,ekj8bk3,Karl Malone,,Karl Malone,full,,neu
+1105,elb0cty,Curry,,Stephen Curry,last,,neu
+141,ejzx1hw,Marvin the Martian,,Marvin Bagley III,nick,n,pos
+754,ekq4wdr,LeBron,,LeBron James,first,,neu
+558,ekgrqgw,Bojan Bogdanovic,,Bojan Bogdanovic,full,,neu
+560,ekgrqgw,Šarić,,Dario Saric,last,,neu
+561,ekgrqgw,Šiši,,Dario Saric,nick,n,neu
+3,ejv1ji0,Anthony Davis,,Anthony Davis,full,,pos
+789,eksep9c,Larry legend,,Larry Bird,nick,p,pos
+436,ekbocpp,Kyrie,,Kyrie Irving,first,,neg
+1069,el8t087,HARDEN,,James Harden,last,,neg
+750,ekqw6ri,Josh Smith,,Josh Smith,full,,pos
+39,ejwaejh,Russ,,Russell Westbrook,nick,n,pos
+771,ekt694w,Zhaire,,Zhaire Smith,first,,pos
+597,ekkx079,Anthony Davis,,Anthony Davis,full,,pos
+504,ekfo9zw,James Harden,,James Harden,full,,neg
+411,ekbi7nr,Wilt,,Wilt Chamberlain,first,,pos
+88,ejx03ek,Kelly Olynyk,,Kelly Olynyk,full,,neg
+881,ekxq6la,Bernie,,Bernie Sanders,x,,
+786,ektiwsv,Durant,,Kevin Durant,last,,neg
+585,ekkw1i4,Derrick Coleman,,Derrick Coleman,full,,pos
+801,eksuo9g,TMac,,Tracy McGrady,nick,n,pos
+821,ekwa7q3,Kanter,,Enes Kanter,last,,neu
+128,ejy95vc,LeBron,,LeBron James,first,,neu
+290,ek56czx,CP3,,Chris Paul,nick,n,neg
+1067,el8zpks,Lebron,,LeBron James,first,,neg
+704,ekpm5w0,Murray,,Jamal Murray,last,,neu
+708,ekpm5w0,Towns,,Karl-Anthony Towns,last,,neu
+462,ekf3qm5,KD,,Kevin Durant,nick,n,neg
+541,eki4c0l,Lebron,,LeBron James,first,,pos
+722,ekpumci,Embiid,,Joel Embiid,last,,pos
+192,ek15lge,Jokic,,Nikola Jokic,last,,pos
+1006,el4y3up,Amir Johnson,,Amir Johnson,full,,neu
+1087,el9ofoo,Al fa-rook ah-me-new,,Al-Farouq Aminu,nick,n,neu
+980,el56ai0,Ben,,Ben Simmons,first,,neg
+760,ekqkv4p,Westbrook,,Russell Westbrook,last,,neg
+23,ejw8njg,Ja,,Ja Morant,first,,pos
+174,ek012x8,durant,,Kevin Durant,last,,neu
+529,ekfrzx9,giannis,,Giannis Antetokounmpo,first,,neu
+979,el2s3ev,CJ,,CJ McCollum,first,,neu
+398,ekcis49,Adams,,Steven Adams,last,,pos
+622,ekij5ap,Steph,,Stephen Curry,nick,n,neu
+613,ekj8eu3,Giannis,,Giannis Antetokounmpo,first,,neu
+614,ekj8eu3,Gobert,,Rudy Gobert,last,,pos
+615,ekj8eu3,Beverly,,Patrick Beverley,last,,neu
+616,ekj8eu3,D Green,,Draymond Green,nick,n,neu
+617,ekj8eu3,Kawhi,,Kawhi Leonard,first,,neu
+618,ekj8eu3,Embiid,,Joel Embiid,last,,neu
+344,ek8dh7g,harden,,James Harden,last,,neu
+678,eknwbdi,Harden,,James Harden,last,,neg
+868,ekz1zx6,Currys,,Stephen Curry,last,,pos
+922,el0rqqs,Jordan,,Michael Jordan,last,,neu
+657,ekmi7yz,Kanter,,Enes Kanter,last,,neg
+289,ek75ln3,Harden,,James Harden,last,,pos
+1029,el86rbj,Russell,,D'Angelo Russell,last,,neg
+1031,el86rbj,Kerr,,Steve Kerr,x,,
+1035,el86rbj,Giannis,,Giannis Antetokounmpo,first,,neu
+822,ekunyzt,Lowry,,Kyle Lowry,last,,neg
+823,ekunyzt,Harden,,James Harden,last,,neg
+477,ekdel49,Larry Hughes,,Larry Hughes,full,,neg
+478,ekdel49,Drew Gooden,,Drew Gooden,full,,neg
+481,ekdel49,kd,,Kevin Durant,nick,n,neg
+944,el1l53w,Ben,,Ben Simmons,first,,neu
+525,ekhmflc,Bledsoe,,Eric Bledsoe,last,,neu
+526,ekhmflc,Scary Terry,,Terry Rozier,nick,p,pos
+674,ekld3gl,LeBron James,,LeBron James,full,,neg
+746,ekpz351,Giannis,,Giannis Antetokounmpo,first,,neg
+1042,el6dscr,Russ,,Russell Westbrook,nick,n,pos
+136,ejwvlxw,KD,,Kevin Durant,nick,n,neu
+113,ejz8ssd,Bamba,,Mohamed Bamba,last,,pos
+959,ekzjopa,Kurucs,,Rodions Kurucs,last,,neg
+107,ejzb4k3,Bron,,LeBron James,nick,n,neu
+109,ejzb4k3,Love,,Kevin Love,last,,neu
+572,ekfvxfy,Ty,,Tyronn Lue,x,,
+968,el4xbg9,Giannis,,Giannis Antetokounmpo,first,,pos
+934,el1kqdi,KD,,Kevin Durant,nick,n,pos
+938,el1kqdi,Chris Paul,,Chris Paul,full,,neu
+198,ek17iwm,Lance,,Lance Stephenson,first,,neu
+199,ek17iwm,Russ,,Russell Westbrook,nick,n,neg
+453,ekde58r,Cousins,,DeMarcus Cousins,last,,neu
+286,ek73aw3,harden,,James Harden,last,,pos
+1012,el44n4h,Lillard,,Damian Lillard,last,,pos
+549,ekhp4m0,James Harden,,James Harden,full,,pos
+552,ekhp4m0,CP3,,Chris Paul,nick,n,neg
+824,ekwefns,Playoff P,,Paul George,nick,p,pos
+425,ekb420i,Rose,,Derrick Rose,last,,neu
+277,ek6suwj,Giannis,,Giannis Antetokounmpo,first,,pos
+673,ekn59b4,Charles Barkley,,Charles Barkley,full,,neu
+292,ek6duk5,Harden,,James Harden,last,,pos
+739,ekpx5ah,Curry,,Stephen Curry,last,,neg
+626,ekjts7c,Jeanie,,Jeanie Buss,x,,
+631,ekjts7c,Rob,,Rob Pelinka,x,,
+381,ekc4mw1,LeBron,,LeBron James,full,,pos
+209,ek3fbga,Wilt,,Wilt Chamberlain,first,,neu
+210,ek3fbga,Oscar Robertson,,Oscar Robertson,full,,pos
+96,ejxcn87,Kyrie,,Kyrie Irving,first,,pos
+306,ek5ok8w,Curry,,Stephen Curry,last,,pos
+736,ekocora,LeBron,,LeBron James,first,,pos
+298,ek5or6x,Baron Davis,,Baron Davis,full,,neu
+299,ek5or6x,josh hart,,Josh Hart,full,,neu
+30,ejum7ka,Tim duncan,,Tim Duncan,full,,neu
+31,ejum7ka,LeBron,,LeBron James,first,,pos
+962,el02k9d,Giannis,,Giannis Antetokounmpo,first,,pos
+506,ekiapx4,Ginobili,,Manu Ginobili,last,,pos
+844,ekup9zp,LMA,,LaMarcus Aldridge,nick,n,pos
+321,ek8dsri,KD,,Kevin Durant,nick,n,pos
+323,ek8dsri,Curry,,Stephen Curry,last,,pos
+327,ek8dsri,Jokic,,Nikola Jokic,last,,pos
+328,ek8dsri,Embiid,,Joel Embiid,last,,pos
+331,ek8dsri,Lillard,,Damian Lillard,last,,neu
+332,ek8dsri,KAT,,Karl-Anthony Towns,nick,n,neu
+333,ek8dsri,Kyrie,,Kyrie Irving,first,,neu
+423,ekcmr0y,Devin Booker,,Devin Booker,full,,neu
+424,ekcmr0y,Andre Drummond,,Andre Drummond,full,,neu
+539,eki0uno,Harden,,James Harden,last,,neg
+711,ekr675d,Nurkic,,Jusuf Nurkic,last,,pos
+724,ekr9u3s,Harden,,James Harden,last,,pos
+774,ekt8pgu,Westbrook,,Russell Westbrook,last,,neg
+178,ek1vfqd,CP3,,Chris Paul,nick,n,neg
+1084,el8mii0,Nurkic,,Jusuf Nurkic,last,,neu
+590,ekivsxv,Lebron,,LeBron James,first,,neu
+377,ekarwgx,melo,,Carmelo Anthony,nick,n,neg
+1079,elaq54o,Rozier,,Terry Rozier,last,,pos
+156,ek0s0b2,Kobe,,Kobe Bryant,first,,neg
+158,ek0s0b2,MJ,,Michael Jordan,nick,n,pos
+464,ekcyylj,Green,,Draymond Green,last,,pos
+816,ektkfhg,Jarrett Allen,,Jarrett Allen,full,,neg
+530,ekgs5qq,Zion,,Zion Williamson,first,,neu
+218,ek4m7ei,Collin Sexton,,Collin Sexton,full,,pos
+309,ek67ywk,Harden,,James Harden,last,,pos
+380,ekbwbu3,Kobe,,Kobe Bryant,first,,neu
+807,ektrk60,Jimmy,,Jimmy Butler,first,,pos
+1005,el4i5or,Becky Lynch,,Becky Lynch,x,,
+731,ekpl5cs,Kyrie,,Kyrie Irving,first,,pos
+54,ejya2uy,Zion,sampled row 1 of 2,Zion Williamson,first,,neg
+56,ejya2uy,Zion,sampled row 2 of 2,Zion Williamson,first,,neg
+58,ejya2uy,Markkanen,,Lauri Markkanen,,,
+59,ejya2uy,Lavine,sampled row 1 of 4,Zach LaVine,,,
+63,ejya2uy,Valentine,,Denzel Valentine,,,
+70,ejya2uy,Lavine,sampled row 2 of 4,Zach LaVine,,,
+76,ejya2uy,Carter,sampled row 1 of 2,Wendell Carter Jr.,,,
+78,ejya2uy,Lavine,sampled row 3 of 4,Zach LaVine,,,
+83,ejya2uy,Lavine,sampled row 4 of 4,Zach LaVine,,,
+86,ejya2uy,Carter,sampled row 2 of 2,Wendell Carter Jr.,,,
+231,ek2jd1m,Kawhi,,Kawhi Leonard,,,
+970,el4h7ll,Harden,,James Harden,,,
+237,ek2lesp,Danny Green,,Danny Green,,,
+841,ekwdqw0,Kanter,,Enes Kanter,,,
+244,ek4hdae,Harden,,James Harden,,,
+1100,elauzkl,John Stockton,,John Stockton,,,
+582,ekiqsi1,Mason Plumlee,,Mason Plumlee,,,
+220,ek3wwa3,Ben Simmons,,Ben Simmons,full,,neg
+1001,el32b7w,Harris,,Gary Harris,last,,neg
+10,ejwuanc,Pascal,,Pascal Siakam,first,,pos
+200000,ekccy0e,Bagley,,Marvin Bagley III,last,,pos
+200001,ejyi5uy,Harris,,Joe Harris,last,,pos
+200002,elajlow,ty lue,,Tyronn Lue,x,,
+200003,ekd3vln,kobe,,Kobe Bryant,first,,pos
+200004,eka3mtm,Kobe,,Kobe Bryant,first,,neu
+200005,em3i593,Steph,,Stephen Curry,nick,n,neu
+200006,ek57gst,LeBron,,LeBron James,first,,neg
+200007,em3l6rx,kd,,Kevin Durant,nick,n,neg
+200008,ekwhcy7,Donovan,,Donovan Mitchell,first,,neg
+200009,ekwetug,Dame,,Damian Lillard,nick,n,pos
+200010,el7kzo7,Joe Ingles,,Joe Ingles,full,,pos
+200011,ekujpy0,Draymond,,Draymond Green,first,,neu
+200012,elgzp0y,Russ,,Russell Westbrook,nick,n,neg
+200013,el5g39d,Kareem,,Kareem Abdul-Jabbar,first,,pos
+200014,el170qz,KD,,Kevin Durant,nick,n,pos
+200015,ek4ocf0,Beal,,Bradley Beal,last,,neu
+200016,ekqp3lg,Giannis,,Giannis Antetokounmpo,first,,pos
+200017,ekcvesp,Boogie,,DeMarcus Cousins,nick,n,neg
+200018,el57j0x,Tony Battie,,Tony Battie,full,,pos
+200019,ekrd8uk,Westbrook,,Russell Westbrook,last,,neu
+200020,eku7m7y,Livingston,,Shaun Livingston,last,,neg
+200021,em0endw,CP3,,Chris Paul,nick,n,pos
+200022,eljkxtk,Giannis,,Giannis Antetokounmpo,first,,neg
+200023,eku541o,Tobias,,Tobias Harris,first,,pos
+200024,ejzuth2,Klay,,Klay Thompson,first,,pos
+200025,ekez010,Steph,,Stephen Curry,nick,n,neg
+200026,ekcvnas,PG,,Paul George,nick,n,pos
+200027,ek4q3pd,Stevens,,Brad Stevens,x,,
+200028,ekuvqn9,Russell Westbrook,,Russell Westbrook,full,,neg
+200029,ely4054,Joel,,Joel Embiid,first,,neu
+200030,ekem2gi,jaylen,,Jaylen Brown,first,,pos
+200031,ek714ef,Stephen A,,Stephen A. Smith,x,,
+200032,eldoypg,Lebron,,LeBron James,first,,pos
+200033,ekw5lvz,Lillard,,Damian Lillard,last,,pos
+200034,ele4kcz,lowry,,Kyle Lowry,last,,neg
+200035,ekyz7ha,Dame,,Damian Lillard,nick,n,pos
+200036,elnk3rz,Aminu,,Al-Farouq Aminu,last,,neg
+200037,ektz0la,KLow,,Kyle Lowry,nick,n,pos
+200038,ektzhnt,KYLE,,Kyle Lowry,first,,neg
+200039,el4e0lo,kyrie,,Kyrie Irving,first,,pos
+200040,ekld1a9,Shaq,,Shaquille O'Neal,nick,n,pos
+200041,ejxymo2,Shaq,,Shaquille O'Neal,nick,n,neg
+200042,elgdyhn,AD,,Anthony Davis,nick,n,neg
+200043,ekq7ast,KD,,Kevin Durant,nick,n,pos
+200044,elhau9j,Simmons,,Ben Simmons,last,,pos
+200045,em4ck6t,Jokic,,Nikola Jokić,last,,pos
+200046,elmrxvv,harkless,,Maurice Harkless,last,,neg
+200047,ekhdoit,Ingram,,Brandon Ingram,last,,neg
+200048,elzzj06,Giannis,,Giannis Antetokounmpo,first,,neu
+200049,ek0w5af,deron williams,,Deron Williams,full,,pos

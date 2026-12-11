@@ -1,0 +1,48 @@
+{
+ "A_tweet_base_lr2e-5_ep4": {
+  "eval_loss": 0.7682476043701172,
+  "eval_macro_f1": 0.6898761765160085,
+  "eval_accuracy": 0.7197604790419162,
+  "eval_runtime": 1.6306,
+  "eval_samples_per_second": 512.092,
+  "eval_steps_per_second": 16.559,
+  "epoch": 4.0
+ },
+ "B_tweet_base_lr1e-5_ep6": {
+  "eval_loss": 0.8838606476783752,
+  "eval_macro_f1": 0.7024173008586375,
+  "eval_accuracy": 0.7508982035928143,
+  "eval_runtime": 1.6308,
+  "eval_samples_per_second": 512.016,
+  "eval_steps_per_second": 16.556,
+  "epoch": 6.0
+ },
+ "C_tweet_base_lr3e-5_ep3": {
+  "eval_loss": 1.146054744720459,
+  "eval_macro_f1": 0.6955779770802192,
+  "eval_accuracy": 0.7425149700598802,
+  "eval_runtime": 1.6419,
+  "eval_samples_per_second": 508.564,
+  "eval_steps_per_second": 16.445,
+  "epoch": 3.0
+ },
+ "D_siebert_large_lr1e-5_ep4": {
+  "eval_loss": 0.7830955982208252,
+  "eval_macro_f1": 0.6576942934624302,
+  "eval_accuracy": 0.6922155688622754,
+  "eval_runtime": 4.6744,
+  "eval_samples_per_second": 178.633,
+  "eval_steps_per_second": 5.776,
+  "epoch": 4.0
+ },
+ "E_tweet_large_lr1e-5_ep4": {
+  "eval_loss": 1.1241436004638672,
+  "eval_macro_f1": 0.7482463777853195,
+  "eval_accuracy": 0.7724550898203593,
+  "eval_runtime": 4.2894,
+  "eval_samples_per_second": 194.665,
+  "eval_steps_per_second": 6.295,
+  "epoch": 4.0
+ },
+ "winner": "E_tweet_large_lr1e-5_ep4"
+}

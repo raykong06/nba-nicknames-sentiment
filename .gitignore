@@ -1,0 +1,15 @@
+# secrets
+.env
+
+# data that is not shared (Reddit comment text) or too large for GitHub
+data/raw/*.db
+data/raw/*.zst
+data/final/mentions_final.jsonl
+data/final/hand_labels_235_locked.csv
+/models/
+adroit/upload/*.jsonl.gz
+
+# Python and OS files
+__pycache__/
+*.pyc
+.DS_Store
